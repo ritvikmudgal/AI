@@ -18,3 +18,9 @@ reverse_list(L, R) :-
 % ?- reverse_list([], R).
 % ?- reverse_list([a], R).
 
+:- initialization(main).
+
+main :-
+    reverse_list([1,2,3,4,5], R),
+    write(R),
+    nl.
